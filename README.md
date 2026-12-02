@@ -5,9 +5,9 @@ Project UAS FrontEnd dengan tema E-health
 ## Daftar Anggota
 
 - [Steven Pratama - 535250154](https://github.com/CatBounceXD)
-- [Yael Rehuellah - 535250177](https://github.com/YaelRehuellah)
+- [Yael Rehuellah - 535250175](https://github.com/YaelRehuellah)
 - [Sekar Aruma Putri - 535250167](https://github.com/sekarputri5795-boop)
-- [Syafiqa Aida Purwati - 535250175](https://github.com/underemplloyed)
+- [Syafiqa Aida Purwati - 535250177](https://github.com/underemplloyed)
 - [Summaya Kaylani - 535250159](https://github.com/keylparker)
 
 ---
